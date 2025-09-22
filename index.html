@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cuenta regresiva en segundos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Cuenta regresiva en segundos</h1>
+
+        <section class="picker" id="picker">
+            <label for="dateInput">Selecciona una fecha:</label>
+            <input type="date" id="dateInput" />
+            <div class="actions">
+                <button id="acceptBtn" class="btn primary" disabled>Aceptar</button>
+            </div>
+        </section>
+
+        <section class="countdown hidden" id="countdown">
+            <div class="lead" id="leadTop">faltan</div>
+            <div class="seconds" id="secondsRemaining">—</div>
+            <div class="lead" id="leadBottom">para llegar al dia que quieres.</div>
+            <div class="actions">
+                <button id="modifyBtn" class="btn">Modificar fecha</button>
+            </div>
+        </section>
+
+ 
+    </main>
+
+    <script src="script.js"></script>
+    <noscript>Esta página requiere JavaScript para funcionar.</noscript>
+</body>
+<!-- Hecho con ❤ -->
+</html>
+
+
